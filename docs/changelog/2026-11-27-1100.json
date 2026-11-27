@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27-1100",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 6
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": {
+      "dailyhonker.com": {
+        "name": "Daily Honker",
+        "changes": [
+          "questionable: added ['lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dailykos.com": {
+        "name": "Daily Kos",
+        "changes": [
+          "reporting: 'mostly-factual' -> 'mixed'"
+        ]
+      },
+      "dailypoliticalnewswire.com": {
+        "name": "Daily Political Newswire",
+        "changes": [
+          "questionable: added ['lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dailystormer.in": {
+        "name": "Daily Stormer",
+        "changes": [
+          "questionable: added ['conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'hate', 'misinformation', 'poor-sourcing', 'propaganda', 'pseudoscience']"
+        ]
+      },
+      "dailysurge.com": {
+        "name": "Daily Surge",
+        "changes": [
+          "questionable: added ['failed-fact-checks', 'false-claims', 'lack-of-transparency', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "mirror.co.uk": {
+        "name": "Daily Mirror",
+        "changes": [
+          "reporting: 'mostly-factual' -> 'mixed'"
+        ]
+      }
+    }
+  }
+}
