@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-28-1100",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 13
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": {
+      "dailyhonker.com": {
+        "name": "Daily Honker",
+        "changes": [
+          "questionable: removed ['lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dailykos.com": {
+        "name": "Daily Kos",
+        "changes": [
+          "reporting: 'mixed' -> 'mostly-factual'"
+        ]
+      },
+      "dailypoliticalnewswire.com": {
+        "name": "Daily Political Newswire",
+        "changes": [
+          "questionable: removed ['lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dailystormer.in": {
+        "name": "Daily Stormer",
+        "changes": [
+          "questionable: removed ['conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'hate', 'misinformation', 'poor-sourcing', 'propaganda', 'pseudoscience']"
+        ]
+      },
+      "dailysurge.com": {
+        "name": "Daily Surge",
+        "changes": [
+          "questionable: removed ['failed-fact-checks', 'false-claims', 'lack-of-transparency', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dcbluedot.com": {
+        "name": "DC Blue Dot",
+        "changes": [
+          "questionable: removed ['conspiracy', 'lack-of-transparency', 'misinformation', 'propaganda']"
+        ]
+      },
+      "dcdirtylaundry.com": {
+        "name": "DC Dirty Laundry",
+        "changes": [
+          "questionable: removed ['conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'misinformation', 'poor-sourcing', 'propaganda', 'pseudoscience']"
+        ]
+      },
+      "dcgazette.com": {
+        "name": "DC Gazette",
+        "changes": [
+          "questionable: removed ['conspiracy', 'false-claims', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "dcweekly.org": {
+        "name": "DC Weekly",
+        "changes": [
+          "questionable: removed ['censorship', 'conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'imposter', 'lack-of-transparency', 'misinformation', 'plagiarism', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "deadspin.com": {
+        "name": "Deadspin",
+        "changes": [
+          "reporting: 'high' -> 'mostly-factual'",
+          "credibility: 'high-credibility' -> 'medium-credibility'"
+        ]
+      },
+      "debka.com": {
+        "name": "DEBKAfile",
+        "changes": [
+          "questionable: removed ['lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "deepleftfield.info": {
+        "name": "Deep Left Field",
+        "changes": [
+          "questionable: removed ['conspiracy', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "mirror.co.uk": {
+        "name": "Daily Mirror",
+        "changes": [
+          "reporting: 'mixed' -> 'mostly-factual'"
+        ]
+      }
+    }
+  }
+}
