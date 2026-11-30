@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30-1101",
+  "summary": {
+    "added": 4,
+    "removed": 3,
+    "modified": 2
+  },
+  "changes": {
+    "added": [
+      {
+        "domain": "atlantanewsfirst.com",
+        "name": "Atlanta News First"
+      },
+      {
+        "domain": "denver7.com",
+        "name": "KMGH - Denver7"
+      },
+      {
+        "domain": "firstalert4.com",
+        "name": "KMOV - St. Louis News"
+      },
+      {
+        "domain": "theins.press",
+        "name": "The Insider (Latvia)"
+      }
+    ],
+    "removed": [
+      {
+        "domain": "cbs46.com",
+        "name": "WGCL - Atlanta News"
+      },
+      {
+        "domain": "kmov.com",
+        "name": "KMOV - St. Louis News"
+      },
+      {
+        "domain": "theins.ru",
+        "name": "The Insider (Latvia)"
+      }
+    ],
+    "modified": {
+      "gript.ie": {
+        "name": "Gript.ie",
+        "changes": [
+          "reporting: 'mixed' -> 'mostly-factual'"
+        ]
+      },
+      "thedenverchannel.com": {
+        "name": "KCDO - Denver News",
+        "changes": [
+          "name: 'KMGH - Denver7' -> 'KCDO - Denver News'"
+        ]
+      }
+    }
+  }
+}
