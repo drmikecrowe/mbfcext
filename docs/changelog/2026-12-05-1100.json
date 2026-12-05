@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-05-1100",
+  "summary": {
+    "added": 3,
+    "removed": 4,
+    "modified": 2
+  },
+  "changes": {
+    "added": [
+      {
+        "domain": "cbs46.com",
+        "name": "WGCL - Atlanta News"
+      },
+      {
+        "domain": "kmov.com",
+        "name": "KMOV - St. Louis News"
+      },
+      {
+        "domain": "theins.ru",
+        "name": "The Insider (Latvia)"
+      }
+    ],
+    "removed": [
+      {
+        "domain": "atlantanewsfirst.com",
+        "name": "Atlanta News First"
+      },
+      {
+        "domain": "denver7.com",
+        "name": "KMGH - Denver7"
+      },
+      {
+        "domain": "firstalert4.com",
+        "name": "KMOV - St. Louis News"
+      },
+      {
+        "domain": "theins.press",
+        "name": "The Insider (Latvia)"
+      }
+    ],
+    "modified": {
+      "dcweekly.org": {
+        "name": "DC Weekly",
+        "changes": [
+          "questionable: added ['censorship', 'conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'imposter', 'lack-of-transparency', 'misinformation', 'plagiarism', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "thedenverchannel.com": {
+        "name": "KMGH - Denver7",
+        "changes": [
+          "name: 'KCDO - Denver News' -> 'KMGH - Denver7'"
+        ]
+      }
+    }
+  }
+}
