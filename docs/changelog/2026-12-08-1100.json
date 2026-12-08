@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08-1100",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 2
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": {
+      "deplorablekel.com": {
+        "name": "Deplorable Kel",
+        "changes": [
+          "questionable: removed ['conspiracy', 'failed-fact-checks', 'false-claims', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "digg.com": {
+        "name": "Digg",
+        "changes": [
+          "bias: 'left-center' -> 'center'",
+          "credibility: 'high-credibility' -> 'medium-credibility'"
+        ]
+      }
+    }
+  }
+}
