@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21-1100",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 1
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": {
+      "spectator.com": {
+        "name": "The Spectator (uk)",
+        "changes": [
+          "bias: 'right-center' -> 'right'",
+          "reporting: 'mostly-factual' -> 'high'"
+        ]
+      }
+    }
+  }
+}
