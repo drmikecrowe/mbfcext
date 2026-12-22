@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-22-1100",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "modified": 1
+  },
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": {
+      "newsfactsnetwork.com": {
+        "name": "News Facts Network (NFN)",
+        "changes": [
+          "reporting: 'very-high' -> 'high'"
+        ]
+      }
+    }
+  }
+}
