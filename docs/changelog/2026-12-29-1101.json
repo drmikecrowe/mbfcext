@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-29-1101",
+  "summary": {
+    "added": 2,
+    "removed": 2,
+    "modified": 3
+  },
+  "changes": {
+    "added": [
+      {
+        "domain": "news24.com.au",
+        "name": "News24 Australia"
+      },
+      {
+        "domain": "rt-english.com",
+        "name": "RT News"
+      }
+    ],
+    "removed": [
+      {
+        "domain": "rt.com",
+        "name": "RT News"
+      },
+      {
+        "domain": "skynews.com.au",
+        "name": "Sky News Australia"
+      }
+    ],
+    "modified": {
+      "en-volve.com": {
+        "name": "En-volve",
+        "changes": [
+          "questionable: removed ['conspiracy', 'failed-fact-checks', 'fake-news', 'false-claims', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda']"
+        ]
+      },
+      "endtimeheadlines.org": {
+        "name": "End Time Headlines",
+        "changes": [
+          "bias: 'right-center' -> 'right'"
+        ]
+      },
+      "vigilantnews.com": {
+        "name": "Vigilant News",
+        "changes": [
+          "questionable: removed ['conspiracy', 'failed-fact-checks', 'false-claims', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda', 'pseudoscience']"
+        ]
+      }
+    }
+  }
+}
