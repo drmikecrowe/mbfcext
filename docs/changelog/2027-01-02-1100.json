@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02-1100",
+  "summary": {
+    "added": 1,
+    "removed": 1,
+    "modified": 5
+  },
+  "changes": {
+    "added": [
+      {
+        "domain": "scienceandculture.com",
+        "name": "Science and Culture Today"
+      }
+    ],
+    "removed": [
+      {
+        "domain": "evolutionnews.org",
+        "name": "Evolution News and Science Today"
+      }
+    ],
+    "modified": {
+      "abcbusinessnews.com": {
+        "name": "Experience Awareness (AbcBusinessNews.com)",
+        "changes": [
+          "questionable: removed ['conspiracy', 'fake-news', 'false-claims', 'imposter', 'lack-of-transparency', 'misinformation', 'propaganda', 'pseudoscience']"
+        ]
+      },
+      "euromaidanpress.com": {
+        "name": "Euromaidan Press",
+        "changes": [
+          "reporting: 'high' -> 'mostly-factual'"
+        ]
+      },
+      "explainlife.com": {
+        "name": "Explain Life",
+        "changes": [
+          "questionable: removed ['conspiracy', 'false-claims', 'lack-of-transparency', 'misinformation', 'poor-sourcing', 'propaganda', 'pseudoscience']"
+        ]
+      },
+      "factcheckingturkey.com": {
+        "name": "Fact Checking Turkey",
+        "changes": [
+          "questionable: removed ['misinformation', 'propaganda']"
+        ]
+      },
+      "factswanted.com": {
+        "name": "Facts Wanted",
+        "changes": [
+          "questionable: removed ['lack-of-transparency', 'plagiarism', 'poor-sourcing']"
+        ]
+      }
+    }
+  }
+}
